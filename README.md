@@ -4,7 +4,7 @@
 **Ficha:** 3336248  
 **Programa:** Análisis y desarrollo de software (SENA)  
 **Correo:** maryurycardenas733@gmail.com  
-**Repositorio:** https://github.com/maryurycardenas/modulo-clientes-spring.git
+**Repositorio:** https://github.com/maryurycardenas/modulo-clientes.git
 
 ## Cumplimiento de la lista de chequeo
 | Indicador | Dónde se evidencia |
