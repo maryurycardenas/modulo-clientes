@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Clientes</title>
+  <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+  <h1>Módulo de Gestión de Clientes</h1>
+
+  <!-- Mensajes enviados por el controlador después de guardar o eliminar -->
+  <div class="msg" th:if="${mensaje}" th:text="${mensaje}"></div>
+  <div class="error" th:if="${error}" th:text="${error}"></div>
+
+  <!-- Formulario con método GET: búsqueda por parámetro -->
+  <form th:action="@{/clientes}" method="get">
+    <input type="text" name="q" th:value="${q}" placeholder="Buscar por nombre o correo">
+    <button class="btn" type="submit">Buscar</button>
+    <a class="btn" th:href="@{/clientes/nuevo}">+ Nuevo cliente</a>
+  </form>
+  <br>
+
+  <table>
+    <tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Acciones</th></tr>
+    <tr th:each="c : ${clientes}">
+      <td th:text="${c.id}"></td>
+      <td th:text="${c.nombre}"></td>
+      <td th:text="${c.correo}"></td>
+      <td th:text="${c.telefono}"></td>
+      <td>
+        <a class="btn" th:href="@{/clientes/{id}/editar(id=${c.id})}">Editar</a>
+        <!-- Eliminar modifica datos: se envía por POST -->
+        <form class="inline" th:action="@{/clientes/{id}/eliminar(id=${c.id})}" method="post"
+              onsubmit="return confirm('¿Eliminar este cliente?');">
+          <button class="btn btn-rojo" type="submit">Eliminar</button>
+        </form>
+      </td>
+    </tr>
+    <tr th:if="${#lists.isEmpty(clientes)}">
+      <td colspan="5">No hay clientes para mostrar.</td>
+    </tr>
+  </table>
+</body>
+</html>
