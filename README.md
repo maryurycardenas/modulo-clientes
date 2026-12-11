@@ -1,5 +1,4 @@
-# Módulo de Gestión de Clientes con Spring Boot (GA7-220501096-AA3-EV01)
-
+Módulo de clientes: back-end con Spring Boot (AA3-EV01) y front-end con React (AA4-EV03)
 **Aprendiz:** Maryury Cárdenas Ortega  
 **Ficha:** 3336248  
 **Programa:** Análisis y desarrollo de software (SENA)  
