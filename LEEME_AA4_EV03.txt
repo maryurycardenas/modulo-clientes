@@ -1,0 +1,7 @@
+GA7-220501096-AA4-EV03 - Front-end del módulo de clientes (React)
+1. Copiar la carpeta "src" dentro del proyecto modulo-clientes (reemplazar/combinar).
+2. Encender Spring Boot como siempre.
+3. Abrir http://localhost:8080/front/index.html (requiere internet para cargar React).
+Archivos nuevos:
+- src/main/java/.../controller/ClienteRestController.java : API JSON.
+- src/main/resources/static/front/ : pantallas en React (index.html, css/, js/).

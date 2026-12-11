@@ -1,0 +1,32 @@
+/* Estilos del módulo de clientes. Paleta tomada del verde institucional. */
+:root {
+  --fondo: #f5f7f2; --tinta: #1c2b1f; --verde: #39a900; --verde-oscuro: #2b7d00;
+  --borde: #d5dccf; --peligro: #b3261e; --blanco: #fff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font-family: "Segoe UI", Arial, sans-serif; line-height: 1.5; }
+.barra { background: var(--verde-oscuro); color: var(--blanco); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 12px 24px; }
+.barra__titulo { margin: 0; font-size: 1.25rem; }
+.barra__menu { display: flex; gap: 8px; }
+.barra__menu a { color: var(--blanco); text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+.barra__menu a.active { background: rgba(255, 255, 255, .22); font-weight: 600; }
+.contenido { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+h2 { margin-top: 0; }
+.buscador { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.buscador input { flex: 1 1 220px; }
+input { padding: 9px 10px; border: 1px solid var(--borde); border-radius: 6px; font: inherit; background: var(--blanco); }
+input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #9bd66b; outline-offset: 1px; }
+button, .boton { padding: 8px 14px; border: 1px solid var(--borde); border-radius: 6px; background: var(--blanco); color: var(--tinta); font: inherit; text-decoration: none; cursor: pointer; display: inline-block; }
+.boton--principal { background: var(--verde-oscuro); border-color: var(--verde-oscuro); color: var(--blanco); }
+.boton--peligro { color: var(--peligro); border-color: var(--peligro); }
+.tabla-contenedor { overflow-x: auto; background: var(--blanco); border: 1px solid var(--borde); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--borde); }
+th { background: #eaf1e4; }
+.acciones { display: flex; gap: 8px; flex-wrap: wrap; }
+.formulario { background: var(--blanco); border: 1px solid var(--borde); border-radius: 8px; padding: 20px; max-width: 480px; display: grid; gap: 14px; }
+.campo { display: grid; gap: 4px; font-weight: 600; }
+.campo__error { color: var(--peligro); font-weight: 400; font-size: .9rem; }
+.aviso { padding: 10px 14px; border-radius: 6px; margin: 0 0 14px; }
+.aviso--ok { background: #e3f4d7; border: 1px solid var(--verde); }
+.aviso--error { background: #fde7e5; border: 1px solid var(--peligro); }
